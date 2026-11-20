@@ -27,3 +27,12 @@ https://zenlayer.atlassian.net/wiki/spaces/GTSC/pages/14015594497/.+NOC
 https://zenlayer.atlassian.net/wiki/spaces/GTSC/pages/14015594497
 
 Fred_112701#
+
+
+hilda1127
+
+
+show bgp net 172.21.64.2 received-routes
+
+
+show configuration | display set | match rp_IPT-OUT-NTT

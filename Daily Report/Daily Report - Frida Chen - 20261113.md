@@ -3,7 +3,7 @@
 # 开会
 
 1. salesforce及时关单，方便其他同事分析数据
-2. cid-资源，流量监控图，
+2. cid-资源，流量监控图
 # 作业
 ## 1 bmc重启
 
@@ -19,7 +19,7 @@ https://zenlayer.atlassian.net/wiki/spaces/GSC/pages/12234948793/BMC
 
 ### 1.2 其他替代查询
 - grafana bmc - ip usage 
-
+·
 ![[IMG-20261113103533301.png]]
 
 - oss-bmc
